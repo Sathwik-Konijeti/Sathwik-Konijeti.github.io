@@ -270,7 +270,7 @@ section { padding: 4.5rem 0; }
 .cert-dot.pending { background: var(--accent); }
 .cert-dot.course { background: var(--border2); }
 .cert-name { font-size: 0.92rem; font-weight: 600; color: var(--text); margin-bottom: 0.15rem; }
-.cert-issuer { font-size: 0.8rem; color: var(--text3); }
+.cert-issuer { font-size: 0.8rem; color: var(--text3); overflow-wrap: anywhere; }
 
 /* CONTACT */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
